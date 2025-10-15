@@ -1,0 +1,98 @@
+.product-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: #222;
+}
+
+.product-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #3b3b98;
+}
+
+.segment-editor {
+  background: #f9fafc;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 2rem;
+}
+
+.segment-editor h2 {
+  margin-bottom: 0.5rem;
+  color: #444;
+}
+
+.segment-textarea {
+  width: 100%;
+  height: 100px;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  resize: vertical;
+}
+
+.segment-button {
+  background-color: #3b3b98;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.segment-button:hover {
+  background-color: #2a2a6a;
+}
+
+.segment-error {
+  color: red;
+  margin-top: 0.5rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.product-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 1rem;
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card h3 {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 0.3rem;
+}
+
+.on-sale {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.not-sale {
+  color: #999;
+}
+
+.no-products {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+}
